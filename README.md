@@ -12,18 +12,9 @@ Internet Download Manager (IDM) kullanım süresi dolduğunda veya kayıt uyarı
 
 ## 🛠️ Nasıl Kullanılır?
 
-Projeyi iki farklı şekilde kullanabilirsiniz:
-
-### Yöntem 1: Doğrudan AHK Dosyası Olarak Çalıştırma (Geliştiriciler İçin)
 1. Bilgisayarınızda [AutoHotkey](https://www.autohotkey.com/)'in yüklü olduğundan emin olun.
-2. Bu depodaki `IDM_Kapatici.ahk` dosyasını indirin.
-3. Dosyaya çift tıklayarak çalıştırın. Görev çubuğunun sağ alt köşesinde yeşil bir "H" simgesi belirecektir. Betik artık arka planda çalışmaktadır.
-
-### Yöntem 2: .exe Olarak Kullanma (Son Kullanıcılar İçin)
-Eğer sisteminize herhangi bir ek yazılım kurmak istemiyorsanız:
-1. Sağ taraftaki **Releases** bölümünden projenin derlenmiş `.exe` sürümünü indirin.
-2. İndirdiğiniz dosyayı çalıştırın. 
-3. (İsteğe bağlı) Bilgisayarınız her açıldığında otomatik çalışması için `.exe` dosyasının kısayolunu Windows Başlangıç klasörüne (`shell:startup`) ekleyebilirsiniz.
+2. Bu depodaki `Kapat!.ahk` dosyasını indirin.
+3. Dosyaya çift tıklayarak çalıştırın. Görev çubuğunun sağ alt köşesinde yeşil bir "H" simgesi belirecektir. Betik artık arka planda sessizce çalışmaktadır.
 
 ## 👨‍💻 Geliştirici
 **Yunus Balığı** tarafından açık kaynak topluluğu için geliştirilmiştir.
