@@ -2,7 +2,7 @@
 
 Internet Download Manager (IDM) kullanım süresi dolduğunda veya kayıt uyarıları verdiğinde ekrana gelen can sıkıcı pencereleri, siz daha göremeden sessizce kapatan optimize edilmiş bir AutoHotkey (AHK) betiğidir.
 
-*For the English description, please scroll down. / İngilizce açıklama için aşağı kaydırın.*
+*For the English description, please scroll down. 
 
 **Yasal Uyarı:** Bu proje bir "crack", "patch" veya lisans atlatma aracı değildir. IDM'nin orijinal `.exe` veya `.dll` dosyalarına hiçbir müdahalede bulunmaz. Yalnızca işletim sisteminin standart arayüz komutlarını kullanarak, ekrana gelen diyalog pencerelerini tespit eden ve kapatan zararsız bir otomasyon aracıdır.
 
